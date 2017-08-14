@@ -4,4 +4,7 @@ Here we describe the different Path Planners that we implement and benchmark for
 
 ***
 
-Currently we have the following planners.
+Currently we have the following planners
+
+* RRT
+* [[RRT Connect]]
